@@ -16,7 +16,6 @@ const galleryItems = document.querySelectorAll('.gallery-item');
 const bookingForm = document.getElementById('booking-form');
 const eventButtons = document.querySelectorAll('.event-btn');
 
-<<<<<<< HEAD
 // Monastery Popup Elements
 const rumtekCard = document.getElementById('rumtek-card');
 const rumtekModal = document.getElementById('rumtek-modal');
@@ -48,9 +47,6 @@ const cabClose = document.querySelector('.cab-close');
 // Air Modal Elements
 const airModal = document.getElementById('air-modal');
 const airClose = document.querySelector('.air-close');
-
-=======
->>>>>>> 421e57b1e313aa85165862097f848b5f56e27e5a
 // Global Variables
 let currentDate = new Date();
 let currentMonth = currentDate.getMonth();
@@ -459,7 +455,6 @@ window.addEventListener('scroll', () => {
 	document.head.appendChild(style);
 })();
 
-<<<<<<< HEAD
 // Monastery Popup Functions
 function openRumtekModal() {
     if (rumtekModal) {
@@ -638,6 +633,16 @@ function toggleSignUpPassword() {
         toggleBtn.classList.remove('fa-eye-slash');
         toggleBtn.classList.add('fa-eye');
     }
+}
+
+function toggleModalVisibility(el, isOpen) {
+    if (!el) return;
+    el.style.display = isOpen ? 'block' : 'none';
+    document.body.style.overflow = isOpen ? 'hidden' : 'auto';
+}
+
+function openBookingLink(url) {
+    window.open(url, '_blank');
 }
 
 // Form Validation and Submission
@@ -858,62 +863,41 @@ document.addEventListener('click', (e) => {
 
 // SNT Modal Functions
 function openSNTModal() {
-    if (sntModal) {
-        sntModal.style.display = 'block';
-        document.body.style.overflow = 'hidden';
-    }
+    toggleModalVisibility(sntModal, true);
 }
 
 function closeSNTModal() {
-    if (sntModal) {
-        sntModal.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
+    toggleModalVisibility(sntModal, false);
 }
 
 function bookSNT(route) {
-    // Redirect to redBus SNT booking page
-    window.open('https://www.redbus.in/online-booking/sikkim-nationalised-transport-snt', '_blank');
+    openBookingLink('https://www.redbus.in/online-booking/sikkim-nationalised-transport-snt');
 }
 
 // Cab Modal Functions
 function openCabModal() {
-    if (cabModal) {
-        cabModal.style.display = 'block';
-        document.body.style.overflow = 'hidden';
-    }
+    toggleModalVisibility(cabModal, true);
 }
 
 function closeCabModal() {
-    if (cabModal) {
-        cabModal.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
+    toggleModalVisibility(cabModal, false);
 }
 
 function bookCab(route) {
-    // Redirect to MakeMyTrip cab booking page
-    window.open('https://www.makemytrip.com/car-rental/cab-services-in-sikkim.html', '_blank');
+    openBookingLink('https://www.makemytrip.com/car-rental/cab-services-in-sikkim.html');
 }
 
 // Air Modal Functions
 function openAirModal() {
-    if (airModal) {
-        airModal.style.display = 'block';
-        document.body.style.overflow = 'hidden';
-    }
+    toggleModalVisibility(airModal, true);
 }
 
 function closeAirModal() {
-    if (airModal) {
-        airModal.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
+    toggleModalVisibility(airModal, false);
 }
 
 function bookAir(route) {
-    // Redirect to Expedia flight booking page
-    window.open('https://www.expedia.co.in/Destinations-In-Sikkim.d6049946.Flight-Destinations', '_blank');
+    openBookingLink('https://www.expedia.co.in/Destinations-In-Sikkim.d6049946.Flight-Destinations');
 }
 
 // Event Listeners for SNT Modal
@@ -1012,23 +996,16 @@ function learnMoreAboutEvent(eventName) {
 // Car Rental Modal Functions
 function openCarRentalModal() {
     const carRentalModal = document.getElementById('car-rental-modal');
-    if (carRentalModal) {
-        carRentalModal.style.display = 'block';
-        document.body.style.overflow = 'hidden';
-    }
+    toggleModalVisibility(carRentalModal, true);
 }
 
 function closeCarRentalModal() {
     const carRentalModal = document.getElementById('car-rental-modal');
-    if (carRentalModal) {
-        carRentalModal.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
+    toggleModalVisibility(carRentalModal, false);
 }
 
 function bookCarRental(packageType) {
-    // Redirect to Sikkim taxi website
-    window.open('https://www.sikkim.taxi/', '_blank');
+    openBookingLink('https://www.sikkim.taxi/');
 }
 
 // Add event listeners for calendar functionality
@@ -1071,13 +1048,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Virtual Tour Modal Function
-=======
-document.addEventListener('DOMContentLoaded', () => { console.log('Monastery360 interactivity initialized'); });
-
 // Override openTourModal with 360° iframe implementation using panoramaSources
 // Paste your iframe URLs into panoramaSources at the top of this file
->>>>>>> 421e57b1e313aa85165862097f848b5f56e27e5a
 openTourModal = function(tourType) {
     if (!modal) return;
     const tourTitle = document.getElementById('tour-title');
