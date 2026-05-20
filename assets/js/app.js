@@ -16,7 +16,7 @@ const galleryItems = document.querySelectorAll('.gallery-item');
 const bookingForm = document.getElementById('booking-form');
 const eventButtons = document.querySelectorAll('.event-btn');
 
-<<<<<<< HEAD
+
 // Monastery Popup Elements
 const rumtekCard = document.getElementById('rumtek-card');
 const rumtekModal = document.getElementById('rumtek-modal');
@@ -459,7 +459,7 @@ window.addEventListener('scroll', () => {
 	document.head.appendChild(style);
 })();
 
-<<<<<<< HEAD
+
 // Monastery Popup Functions
 function openRumtekModal() {
     if (rumtekModal) {

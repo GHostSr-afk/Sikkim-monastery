@@ -107,7 +107,7 @@ h3 {
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
-<<<<<<< HEAD
+
     padding: 0 20px;  /* Add some padding for better spacing */
 =======
     padding: 0 ;
@@ -118,7 +118,7 @@ h3 {
 }
 
 .logo-jpeg {
-<<<<<<< HEAD
+
     height: 45px;   /* Slightly smaller height */
     width: auto;    /* Keeps aspect ratio */
     display: block;
@@ -556,7 +556,7 @@ h3 {
 /* Cultural Calendar Section */
 .cultural-calendar {
     padding: 6rem 0;
-<<<<<<< HEAD
+
     background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
     position: relative;
     overflow: hidden;
@@ -643,7 +643,7 @@ h3 {
     background: var(--white);
     border-radius: 20px;
     padding: 2rem;
-<<<<<<< HEAD
+
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
     margin-bottom: 3rem;
     position: relative;
@@ -669,7 +669,7 @@ h3 {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 2rem;
-<<<<<<< HEAD
+
     padding-bottom: 1rem;
     border-bottom: 2px solid #f0f0f0;
 =======
@@ -680,7 +680,7 @@ h3 {
     background: var(--gradient-primary);
     color: var(--white);
     border: none;
-<<<<<<< HEAD
+
     width: 45px;
     height: 45px;
 =======
@@ -692,7 +692,7 @@ h3 {
     display: flex;
     align-items: center;
     justify-content: center;
-<<<<<<< HEAD
+
     transition: all 0.3s ease;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
 =======
@@ -702,7 +702,7 @@ h3 {
 
 .calendar-nav:hover {
     transform: scale(1.1);
-<<<<<<< HEAD
+
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 =======
 >>>>>>> 421e57b1e313aa85165862097f848b5f56e27e5a
@@ -711,7 +711,7 @@ h3 {
 #current-month {
     color: var(--primary-red);
     margin: 0;
-<<<<<<< HEAD
+
     font-size: 1.5rem;
     font-weight: 700;
 =======
@@ -721,7 +721,7 @@ h3 {
 .calendar-grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-<<<<<<< HEAD
+
     gap: 2px;
     background: #f0f0f0;
     border-radius: 15px;
@@ -738,7 +738,7 @@ h3 {
 .calendar-day {
     background: var(--white);
     padding: 1rem;
-<<<<<<< HEAD
+
     min-height: 90px;
 =======
     min-height: 80px;
@@ -748,7 +748,7 @@ h3 {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-<<<<<<< HEAD
+
     transition: all 0.3s ease;
     position: relative;
     border: 1px solid #f0f0f0;
@@ -759,7 +759,7 @@ h3 {
 
 .calendar-day:hover {
     background: var(--light-gold);
-<<<<<<< HEAD
+
     transform: scale(1.05);
     z-index: 2;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
@@ -769,7 +769,7 @@ h3 {
 
 .calendar-day.other-month {
     color: #ccc;
-<<<<<<< HEAD
+
     background: #fafafa;
 =======
 >>>>>>> 421e57b1e313aa85165862097f848b5f56e27e5a
@@ -779,7 +779,7 @@ h3 {
     background: var(--gradient-gold);
     color: var(--white);
     font-weight: bold;
-<<<<<<< HEAD
+
     position: relative;
 }
 
@@ -797,7 +797,7 @@ h3 {
 .calendar-day.today {
     background: var(--gradient-primary);
     color: var(--white);
-<<<<<<< HEAD
+
     font-weight: bold;
     box-shadow: 0 0 20px rgba(220, 38, 38, 0.3);
 }
@@ -818,7 +818,7 @@ h3 {
 
 .events-grid {
     display: grid;
-<<<<<<< HEAD
+
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 2rem;
     margin-top: 2rem;
@@ -831,7 +831,7 @@ h3 {
 .event-card {
     background: var(--white);
     border-radius: 20px;
-<<<<<<< HEAD
+
     padding: 0;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     display: flex;
@@ -881,7 +881,7 @@ h3 {
 .event-date {
     background: var(--gradient-primary);
     color: var(--white);
-<<<<<<< HEAD
+
     padding: 1.5rem;
     text-align: center;
     min-width: 100px;
@@ -904,7 +904,7 @@ h3 {
 
 .event-date .day {
     display: block;
-<<<<<<< HEAD
+
     font-size: 2rem;
     font-weight: bold;
     line-height: 1;
@@ -916,7 +916,7 @@ h3 {
 
 .event-date .month {
     display: block;
-<<<<<<< HEAD
+
     font-size: 1rem;
     font-weight: 600;
     margin-top: 0.25rem;
@@ -958,7 +958,7 @@ h3 {
 
 .event-info h4 {
     color: var(--primary-red);
-<<<<<<< HEAD
+
     margin: 0;
     font-size: 1.3rem;
     font-weight: 700;
@@ -969,7 +969,7 @@ h3 {
 
 .event-info p {
     color: var(--text-light);
-<<<<<<< HEAD
+
     margin: 0;
     line-height: 1.5;
     font-size: 0.95rem;
@@ -1284,7 +1284,7 @@ h3 {
     font-style: italic;
 }
 
-<<<<<<< HEAD
+
 .package-features ul {
     list-style: none;
     padding: 0;
@@ -1881,7 +1881,7 @@ h3 {
     .nav-menu li {
         margin: 1rem 0;
     }
-<<<<<<< HEAD
+
     
     .nav-logo {
         gap: 8px;  /* Reduce gap on mobile */
@@ -1996,7 +1996,7 @@ h3 {
     }
 
     .calendar-grid {
-<<<<<<< HEAD
+
         gap: 1px;
 =======
         gap: 0;
@@ -2008,7 +2008,7 @@ h3 {
         min-height: 60px;
         font-size: 0.8rem;
     }
-<<<<<<< HEAD
+
     
     .calendar-tabs {
         flex-direction: column;
@@ -2136,7 +2136,7 @@ html {
     background: var(--dark-red);
 }
 
-<<<<<<< HEAD
+
 /* Monastery Popup Modals */
 .monastery-modal {
     display: none;
